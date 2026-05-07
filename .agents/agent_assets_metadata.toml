@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "bK2UbyD3QNl_Y3NvEk8jr"
+uri = "file://artifacts/ai-story-studio/public/hero.png"
+type = "image"
+title = "Cozy creator studio hero illustration"
